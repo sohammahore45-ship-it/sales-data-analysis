@@ -1,0 +1,13 @@
+
+OrderID,Product,Category,Quantity,Price,City
+101,Laptop,Electronics,2,45000,Pune
+102,Mouse,Accessories,5,500,Mumbai
+103,Keyboard,Accessories,3,1200,Nashik
+104,Mobile,Electronics,2,18000,Pune
+105,Monitor,Electronics,1,12000,Mumbai
+106,Headphones,Accessories,4,2000,Akola
+107,Laptop,Electronics,1,45000,Nashik
+108,Mouse,Accessories,8,500,Pune
+109,Mobile,Electronics,3,18000,Akola
+110,Keyboard,Accessories,5,1200,Mumbai
+  
